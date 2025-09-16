@@ -1,17 +1,51 @@
+<<<<<<< HEAD
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+=======
+>>>>>>> ac9c6d0c48b33c618a49261e2e02f9e99eec49e2
 # Flutter/Dart/Pub related
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
+<<<<<<< HEAD
+=======
 .packages
+>>>>>>> ac9c6d0c48b33c618a49261e2e02f9e99eec49e2
 .pub-cache/
 .pub/
 /build/
 
+<<<<<<< HEAD
+=======
 # Web related
 lib/generated_plugin_registrant.dart
 
+>>>>>>> ac9c6d0c48b33c618a49261e2e02f9e99eec49e2
 # Symbolication related
 app.*.symbols
 
@@ -22,6 +56,8 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+<<<<<<< HEAD
+=======
 
 # iOS related
 **/ios/**/*.mode1v3
@@ -87,3 +123,4 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+>>>>>>> ac9c6d0c48b33c618a49261e2e02f9e99eec49e2
